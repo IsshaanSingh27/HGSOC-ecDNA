@@ -1,0 +1,13 @@
+.DS_Store
+__MACOSX/
+.Rhistory
+.RData
+.Rproj.user/
+data/raw/
+data/processed/
+data/reference/*.gmt
+data/reference/hg38_gencode_v27.txt
+data/reference/MCPcounter_*.txt
+*.part
+HGSOC_ecDNA_analysis.html
+HGSOC_ecDNA_analysis_files/
